@@ -11,5 +11,10 @@ pip3安装第三方库
 安装第三方库
 https://pypi.python.org/pypi/
 
+requests官方教程
+https://requests-docs-cn.readthedocs.io/zh_CN/latest/index.html
+
+
+
 
 
